@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rohit Pal | Portfolio</title>
+
+    <style>
+        /* ===== GLOBAL STYLES ===== */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar {
+            background-color: #0f4cbd;
+            display: flex;
+            justify-content: center;
+        }
+
+        .navbar a {
+            color: white;
+            padding: 1rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== SECTIONS ===== */
+        .section {
+            background-color: white;
+            margin: 1.5rem auto;
+            padding: 1.5rem;
+            width: 90%;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1a73e8;
+        }
+
+        /* ===== SKILLS ===== */
+        .skills span {
+            background-color: #e3f2fd;
+            padding: 0.5rem 1rem;
+            margin: 0.3rem;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Rohit Pal</h1>
+        <p>College Student | Web Development Learner</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="section" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am Rohit Pal, a college student passionate about learning web
+            development and programming. I am currently building my skills
+            in HTML, CSS, JavaScript, and C programming.
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section" id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>C Programming</span>
+            <span>Git & GitHub</span>
+        </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section" id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>Personal Portfolio Website</li>
+            <li>Responsive Web Pages</li>
+            <li>CSS Selectors & Layout Projects</li>
+            <li>C Programming Pattern Programs</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section" id="contact">
+        <h2>Contact</h2>
+        <p>Email: rohit.pal@rungta.org</p>
+        <p>GitHub: github.com/rohitpal-hue</p>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>© 2026 | Rohit Pal</p>
+    </div>
+
+</body>
+</html>
